@@ -46,3 +46,4 @@ A implementação computacional segue o processo de **Backward Induction**:
 Você precisará do Python instalado e da biblioteca `numpy`.
 ```bash
 pip install numpy
+# Projeto-Precifica-o-de-Op-es-CRR-Cox-Ross-Rubinstein-Recursivo-
