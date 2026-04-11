@@ -31,7 +31,7 @@ $$u = e^{v \cdot \sqrt{\Delta t}}$$
 *   **Fator de Descida ($d$):**
 $$d = \frac{1}{u}$$
 
-*   **Probabilidade Neutra ao Risco ($p$):**
+*   **Probabilidade Neutra ao Risco ($q$):**
 *Ajustada para considerar o rendimento de dividendos contínuos ($div$):*
 $$q = \frac{e^{(rf - div) \cdot \Delta t} - d}{u - d}$$
 

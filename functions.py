@@ -3,6 +3,31 @@ import math
 import matplotlib.pyplot as plt
 
 def crr_div(s, k, t, v, rf, div, pc, ae, n):
+    """
+    MODELO BINOMIAL CRR COM DIVIDENDOS
+    
+    Parâmetros
+    ==========
+    s   : float
+        preço atual do ativo
+    k   : float
+        preço de exercício
+    t   : float
+        tempo até o vencimento em anos
+    v   : float
+        volatilidade anualizada
+    rf  : float
+        taxa de juros livre de risco
+    div : float
+        taxa de dividendos proporcionais
+    pc  : int
+        tipo de opção (1 para Call, 0 para Put)
+    ae  : int 
+        estilo da opção (1 para Americana, 0 para Europeia)
+    n   : int
+        número de passos na árvore
+    """
+    
     h = t / n
     u = math.exp(v * math.sqrt(h))
     d = 1 / u
@@ -61,4 +86,7 @@ def plot_binomial_tree(s, t, v, n):
     plt.xlabel("Passos de Tempo")
     plt.ylabel("Nível de Preço (Esquema)")
     plt.grid(True, linestyle='--', alpha=0.5)
+    
+    # Nome do arquivo simplificado para evitar erros no GitHub
+    plt.savefig("arvore_binomial.png", bbox_inches="tight")
     plt.show()
