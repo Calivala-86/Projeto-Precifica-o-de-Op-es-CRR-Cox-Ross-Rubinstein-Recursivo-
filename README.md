@@ -83,7 +83,8 @@ Visualização gráfica da árvore de preços para facilitar a análise dos cami
 ### Pré-requisitos
 Para executar este projeto, você precisará das seguintes bibliotecas:
 ```bash
-pip install numpy matplotlib
+pip install -r requirements.txt
+
 
 
 
