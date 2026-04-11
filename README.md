@@ -42,7 +42,7 @@ A implementação computacional segue o processo de **Backward Induction**:
 ---
 
 ## 4. Visualização e Exportação
-O script gera uma visualização gráfica da árvore de preços para facilitar a análise dos caminhos.
+Visualização gráfica da árvore de preços para facilitar a análise dos caminhos.
 
 <p align="center">
   <img src="arvore_binomial.png" alt="Árvore Binomial de Preços" width="700">
