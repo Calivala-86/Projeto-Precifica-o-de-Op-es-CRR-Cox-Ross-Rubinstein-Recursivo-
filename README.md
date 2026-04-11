@@ -6,7 +6,7 @@ Este notebook implementa o modelo de **Cox-Ross-Rubinstein (CRR)** utilizando os
 O valor de uma opção é o valor esperado de seus fluxos de caixa futuros, descontados a uma taxa livre de risco, sob uma medida de **probabilidade de risco-neutro**.
 
 ### Equação de Precificação Discreta
-De acordo com a **Equação abaixo**, o valor da opção no tempo $t$ é:
+De acordo com a equação abaixo, o valor da opção no tempo $t$ é:
 
 $$C_t = \frac{1}{R} [q C_{t+h}^u + (1-q) C_{t+h}^d]$$
 
@@ -38,21 +38,22 @@ A implementação computacional segue o processo de **Backward Induction**:
    * **Call**: $\max(S_T - K, 0)$
    * **Put**: $\max(K - S_T, 0)$
 3. **Cálculo Backward**: Retrocede-se na árvore aplicando a esperança descontada até chegar ao nó inicial ($t=0$).
-   
 
-## 🚀 Como Usar
+---
+
+## 4. Visualização e Exportação
+O script gera uma visualização gráfica da árvore de preços para facilitar a análise dos caminhos.
+
+<p align="center">
+  <img src="arvore_binomial.png" alt="Árvore Binomial de Preços">
+</p>
 
 ### Pré-requisitos
-Você precisará do Python instalado e da biblioteca `numpy`.
+Para executar este projeto, você precisará das seguintes bibliotecas:
 ```bash
-pip install numpy
-# Projeto-Precifica-o-de-Op-es-CRR-Cox-Ross-Rubinstein-Recursivo-
+pip install numpy matplotlib
 
 
-## 🚀 Como Usar
-
-### Pré-requisitos
-![Árvore Binomial de Preços](arvore_binomial.png)
 
 
 
