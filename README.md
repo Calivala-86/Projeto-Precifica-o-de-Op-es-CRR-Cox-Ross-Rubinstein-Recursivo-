@@ -33,7 +33,7 @@ $$d = \frac{1}{u}$$
 
 *   **Probabilidade Neutra ao Risco ($p$):**
 *Ajustada para considerar o rendimento de dividendos contínuos ($div$):*
-$$p = \frac{e^{(rf - div) \cdot \Delta t} - d}{u - d}$$
+$$q = \frac{e^{(rf - div) \cdot \Delta t} - d}{u - d}$$
 
 *   **Fator de Desconto ($df$):**
 *Utilizado para trazer o valor esperado dos nós futuros ao valor presente:*
