@@ -47,3 +47,16 @@ Você precisará do Python instalado e da biblioteca `numpy`.
 ```bash
 pip install numpy
 # Projeto-Precifica-o-de-Op-es-CRR-Cox-Ross-Rubinstein-Recursivo-
+
+## Visualização e Exportação
+
+O projeto gera uma representação visual do **Modelo de Precificação Binomial**. Esta árvore ilustra as possíveis trajetórias de preço do ativo subjacente ao longo de etapas de tempo discretas.
+
+### Como funciona:
+1. **Cálculo**: O script calcula os movimentos de subida (*up*) e descida (*down*) com base na volatilidade ($\sigma$) e nos intervalos de tempo ($\Delta t$).
+2. **Plotagem**: Utiliza a biblioteca `matplotlib` para mapear os nós e as conexões da evolução dos preços.
+3. **Salvamento**: Para exportar o gráfico final como uma imagem de alta qualidade, utilize:
+
+```python
+plt.savefig("Árvore Binomial de Preços", bbox_inches="tight")
+
